@@ -3,7 +3,7 @@ module cloud.google.com/go
 go 1.24.0
 
 require (
-	cloud.google.com/go/storage v1.57.2
+	cloud.google.com/go/storage v1.57.0
 	github.com/google/go-cmp v0.7.0
 	github.com/google/martian/v3 v3.3.3
 	github.com/googleapis/gax-go/v2 v2.15.0
